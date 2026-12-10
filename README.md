@@ -92,6 +92,7 @@ GitHub:https://github.com/shivsahu-commits
 | [0344-reverse-string](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [0709-to-lower-case](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0709-to-lower-case) |
 ## Hash Table
 |  |
 | ------- |
