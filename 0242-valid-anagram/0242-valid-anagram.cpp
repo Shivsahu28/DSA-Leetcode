@@ -5,6 +5,9 @@ map<char,int>mk;
     bool isAnagram(string s, string t) {
         int n=s.length();
         int k=t.length();
+        if(n!=k){
+            return false;
+        }
        
        for(int i=0;i<n;i++) {
          int count=0;
