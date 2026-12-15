@@ -1,6 +1,6 @@
 class Solution {
 public:
-    bool check(string s,int st,int end){
+    bool check(string &s,int st,int end){
         while(st<=end){
           if(s[st]==s[end]){
             st++;
