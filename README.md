@@ -85,6 +85,7 @@ GitHub:https://github.com/shivsahu-commits
 | [0350-intersection-of-two-arrays-ii](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0680-valid-palindrome-ii](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0680-valid-palindrome-ii) |
+| [0844-backspace-string-compare](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 ## String
@@ -104,6 +105,7 @@ GitHub:https://github.com/shivsahu-commits
 | [0557-reverse-words-in-a-string-iii](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0680-valid-palindrome-ii](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0709-to-lower-case) |
+| [0844-backspace-string-compare](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0844-backspace-string-compare) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 ## Hash Table
 |  |
@@ -195,6 +197,7 @@ GitHub:https://github.com/shivsahu-commits
 | [0496-next-greater-element-i](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0739-daily-temperatures) |
+| [0844-backspace-string-compare](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0844-backspace-string-compare) |
 | [0901-online-stock-span](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0901-online-stock-span) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Bracket Sequences
@@ -227,6 +230,10 @@ GitHub:https://github.com/shivsahu-commits
 |  |
 | ------- |
 | [0680-valid-palindrome-ii](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0680-valid-palindrome-ii) |
+## Simulation
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
 # My DSA Journey
 
