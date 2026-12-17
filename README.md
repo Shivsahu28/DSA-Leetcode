@@ -54,6 +54,7 @@ GitHub:https://github.com/shivsahu-commits
 | [0350-intersection-of-two-arrays-ii](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0496-next-greater-element-i](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0503-next-greater-element-ii) |
+| [0643-maximum-average-subarray-i](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0739-daily-temperatures](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0875-koko-eating-bananas) |
 | [0977-squares-of-a-sorted-array](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -152,6 +153,7 @@ GitHub:https://github.com/shivsahu-commits
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0643-maximum-average-subarray-i](https://github.com/shivsahu-commits/DSA-Leetcode/tree/master/0643-maximum-average-subarray-i) |
 ## Linked List
 |  |
 | ------- |
